@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortanix Challenge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <img id="fort-background" src="./assets/fort-entrance.png" alt="Fortanix Fort Entrance">
+
+        <div id="guard-left" class="guard">
+            <img src="./assets/left-guard.png" alt="Bear Guard">
+            <div class="speech-bubble" id="bubble-left"></div>
+        </div>
+        <div id="guard-right" class="guard">
+            <img src="./assets/right_guard.png" alt="Bear Guard">
+            <div class="speech-bubble" id="bubble-right"></div>
+        </div>
+
+        <div id="question-area">
+            <p id="question-text"></p>
+            <div id="choices-container">
+                </div>
+        </div>
+
+        <div id="game-messages">
+            <p id="message-text"></p>
+            <button id="start-button">Start Game</button>
+        </div>
+
+        <div id="win-screen" style="display: none;">
+            <h2 id="win-message">Trial Passed! Certification Awaits.</h2> 
+            <p style="font-family: 'Cinzel', serif;">Sign your **Certificate of Access** below to claim your prize.</p>
+            
+            <div id="coin-form-area">
+                <input type="email" id="email-input" placeholder="Email Address (Sign your Certificate)" required style="padding: 10px; margin: 10px 0; width: 80%; border-radius: 5px; border: 1px solid #ccc;">
+                <input type="text" id="company-input" placeholder="Company Name" required style="padding: 10px; margin: 10px 0; width: 80%; border-radius: 5px; border: 1px solid #ccc;">
+                
+                <button id="coin-button" style="padding: 15px 30px; font-size: 1.5em; cursor: pointer; background-color: #720e9e; color: white; border: none; border-radius: 8px; margin-top: 20px; margin-left: 20px">
+                    Claim Your Prize
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
